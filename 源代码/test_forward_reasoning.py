@@ -10,7 +10,7 @@ from animal_expert_system import ExpertSystem
 
 def test_forward_reasoning():
     """
-    测试正向推理机，使用书中例5.6的初始事实
+    测试正向推理机
     初始事实：F13(有暗斑点)、F12(有黄褐色皮毛)、F3(吃肉)、F1(有毛发)
     期望结果：推导出H1(cheetah)
     """
@@ -48,7 +48,6 @@ def test_forward_reasoning():
     
     print()
     
-    # 5.3.2函数验证推理结果
     print("4. 结果验证：")
     conclusion = ('animal', 'is', 'cheetah') 
     if conclusion in expert_system.get_facts():
